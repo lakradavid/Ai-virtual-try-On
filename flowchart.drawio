@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36" version="26.1.1">
+  <diagram name="Page-1" id="L__-tNJM0wdNfDvmGANw">
+    <mxGraphModel dx="868" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="jK7fjfC4d8dqeYkJWgtU-1" target="jK7fjfC4d8dqeYkJWgtU-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-1" value="START" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="157.5" y="145" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-2" value="USER INPUTS IMAGES / VIDEOS" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="250" y="220" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-3" value="AI GENERATES 3D AVATAR" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="240" y="300" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-6" value="USER ADJUSTS FIT, SIZE, COLOR" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="250" y="470" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-8" value="OVERLAY CLOTHING/ACCESSORIES (AR +DEPTH SENSING)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="180" y="400" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-10" value="AI PROVIDES RECOMMENDATIONS (BASED ON PREFERENCES)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="125" y="540" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-11" value="VIRTUAL TRY-ON DISPLAY (REALISTIC FIT AND MOVEMENTS)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="160" y="600" width="360" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-12" value="CHECK INVENTORY AND SUGGESTS ITEMS&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="205" y="660" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-14" value="NOTIFY USERS OF DISCOUNTS AND AVAILABLITY" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="157.5" y="720" width="355" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-15" value="USER PROCEEDS TO CHECKOUT" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="200" y="790" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-16" value="COLLECT DATA FOR INSIGHTS" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="180" y="870" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-17" value="END PROCESS" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="310" y="950" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-19" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="285" y="130" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jK7fjfC4d8dqeYkJWgtU-21" value="START" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="17.5" y="145" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
